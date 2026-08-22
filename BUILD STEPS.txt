@@ -1,0 +1,10 @@
+Initital clone:
+git clone --recurse-submodules https://github.com/libxse/commonlibsse-ng-template
+
+Build:
+xmake build
+
+To make intellisense work:
+xmake project -k compile_commands
+Then add a new workspace setting (JSON) in VSCode:
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json"
