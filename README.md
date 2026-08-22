@@ -3,7 +3,7 @@
 ## Purpose
 This is a tiny SKSE plugin for Skyrim AE and SE that prevents the capslock key from switching text input in the game to all-upper-case.  
 
-Tested on SE 1.5.97, 1.6.640, 1.6.1170, and 1.7.99. It should probably work for all other AE versions.
+Tested on 1.5.97, 1.6.640, 1.6.1170, and 1.7.99. It should probably work for all other AE versions.
 
 Based on:
 
